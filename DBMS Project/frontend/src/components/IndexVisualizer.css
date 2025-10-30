@@ -1,0 +1,398 @@
+.index-visualizer {
+  padding: 2rem;
+  max-width: 1600px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  min-height: 100vh;
+}
+
+.visualizer-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.visualizer-header h1 {
+  font-size: 2.5rem;
+  margin: 1rem 0 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.query-selector {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.query-selector h3 {
+  margin: 0 0 1rem;
+  color: #2d3748;
+}
+
+.query-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.query-btn {
+  padding: 0.75rem 1.5rem;
+  background: #f7fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.query-btn:hover {
+  background: #edf2f7;
+  border-color: #cbd5e0;
+}
+
+.query-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.selected-query {
+  background: #2d3748;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.selected-query code {
+  color: #68d391;
+  font-family: 'Courier New', monospace;
+  font-size: 0.95rem;
+}
+
+.comparison-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.plan-column {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.column-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.performance-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.performance-badge.slow {
+  background: #fed7d7;
+  color: #c53030;
+}
+
+.performance-badge.fast {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.reactflow-wrapper {
+  height: 400px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.plan-node {
+  text-align: center;
+}
+
+.node-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.node-detail {
+  font-size: 0.85rem;
+  color: #4a5568;
+  margin-bottom: 0.25rem;
+}
+
+.node-stats {
+  font-size: 0.75rem;
+  color: #718096;
+  font-weight: 500;
+}
+
+.stats-panel {
+  background: #f7fafc;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.stat-item:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.stat-value {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.stat-value.slow {
+  color: #c53030;
+}
+
+.stat-value.fast {
+  color: #22543d;
+}
+
+.comparison-table {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-table h3 {
+  margin: 0 0 1.5rem;
+  color: #2d3748;
+}
+
+.comparison-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.comparison-table th {
+  background: #f7fafc;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.slow-value {
+  color: #c53030;
+  font-weight: 600;
+}
+
+.fast-value {
+  color: #22543d;
+  font-weight: 600;
+}
+
+.improvement {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.animation-control {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.animate-btn {
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.animate-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5);
+}
+
+.animate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.educational-panel {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.educational-panel h3 {
+  margin: 0 0 1.5rem;
+  color: #2d3748;
+  font-size: 1.5rem;
+}
+
+.explanation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.explanation-card {
+  background: #f7fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.explanation-card h4 {
+  margin: 0 0 1rem;
+  color: #2d3748;
+}
+
+.explanation-card p {
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.explanation-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.explanation-card li {
+  padding: 0.5rem 0;
+  color: #4a5568;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.explanation-card li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.best-practices {
+  background: #f7fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.best-practices h4 {
+  margin: 0 0 1rem;
+  color: #2d3748;
+}
+
+.practice-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.practice-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: white;
+  border-radius: 6px;
+}
+
+.practice-icon {
+  font-size: 1.2rem;
+}
+
+.sql-example {
+  background: #2d3748;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.sql-example h4 {
+  margin: 0 0 1rem;
+  color: white;
+}
+
+.code-block {
+  background: #1a202c;
+  color: #68d391;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .comparison-container,
+  .explanation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reactflow-wrapper {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .index-visualizer {
+    padding: 1rem;
+  }
+
+  .visualizer-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .query-buttons {
+    flex-direction: column;
+  }
+
+  .comparison-table {
+    overflow-x: auto;
+  }
+}

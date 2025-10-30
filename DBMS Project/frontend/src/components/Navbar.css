@@ -1,0 +1,112 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-bottom: 1px solid rgba(17, 24, 39, 0.06);
+    box-shadow: var(--shadow-sm);
+    z-index: 1000;
+  }
+
+  .navbar-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+  }
+
+  .navbar-brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+
+  .brand-icon {
+    font-size: 28px;
+    margin-right: 8px;
+  }
+
+  .brand-text {
+    background: linear-gradient(135deg, var(--primary-500) 0%, var(--accent-500) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .nav-link {
+    text-decoration: none;
+    color: var(--color-muted);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    transition: color var(--transition), background-color var(--transition);
+  }
+
+  .nav-link:hover {
+    color: var(--primary-600);
+    background-color: rgba(79, 70, 229, 0.08);
+  }
+
+  .nav-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-left: 20px;
+    border-left: 1px solid rgba(17, 24, 39, 0.06);
+  }
+
+  .user-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+  }
+
+  .user-role {
+    font-size: 18px;
+    margin-left: 4px;
+  }
+
+  .btn-sm {
+    padding: 8px 14px;
+    font-size: 13px;
+    border-radius: var(--radius-sm);
+  }
+
+  @media (max-width: 768px) {
+    .navbar-container {
+      padding: 0 15px;
+    }
+
+    .navbar-menu {
+    gap: 10px;
+    }
+
+    .nav-link {
+      display: none;
+    }
+
+    .nav-user {
+      padding-left: 0;
+      border-left: none;
+    }
+
+    .user-name {
+      display: none;
+    }
+  }
